@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">Bergform — freies Logo-Konzept</title>
+  <desc id="desc">Reduziertes Bergsymbol mit klarer Wortmarke auf hellem Stein-Grau.</desc>
+  <rect width="840" height="630" fill="#d8ddd8"/>
+  <circle cx="420" cy="265" r="105" fill="none" stroke="#293b36" stroke-opacity=".18" stroke-width="2"/>
+  <path d="m334 352 72-112 47 67 34-48 61 93H334Z" fill="none" stroke="#293b36" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m392 352 50-78 27 39" fill="none" stroke="#c96e55" stroke-width="7" stroke-linecap="round"/>
+  <text x="420" y="458" text-anchor="middle" fill="#293b36" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="3">BERGFORM</text>
+  <text x="420" y="496" text-anchor="middle" fill="#293b36" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="5">FREIES LOGO-KONZEPT</text>
+</svg>
