@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
-  <title id="title">Platzhalter fuer ein Portraetfoto</title>
-  <desc id="desc">Abstrakte Illustration, die spaeter durch ein eigenes Foto ersetzt werden kann.</desc>
-  <rect width="720" height="900" fill="#e9eee5"/>
-  <circle cx="360" cy="320" r="126" fill="#d99076" opacity=".86"/>
-  <path d="M104 900c18-214 113-329 256-329s238 115 256 329" fill="#203d32"/>
-  <circle cx="580" cy="160" r="72" fill="#dbeaa0"/>
-  <text x="50" y="72" fill="#203d32" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">LOGOWERK</text>
-</svg>
