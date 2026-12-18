@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Schild-Mockup</title>
+  <desc id="desc">Neutrales Firmenschild mit einem einfachen Bildzeichen und einer Wortmarkenlinie.</desc>
+  <rect width="600" height="400" fill="#e2e4dd"/>
+  <path d="M0 316h600v84H0z" fill="#cbd2c8"/>
+  <rect x="107" y="98" width="386" height="204" rx="5" fill="#fff" filter="url(#shadow)"/>
+  <circle cx="300" cy="177" r="42" fill="#203d32"/>
+  <path d="m278 177 22-29 22 29-22 29z" fill="none" stroke="#dbeaa0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M231 248h138" stroke="#19241f" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+  <defs><filter id="shadow" x="80" y="80" width="440" height="245"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#19241f" flood-opacity=".18"/></filter></defs>
+</svg>
